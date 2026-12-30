@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Hospital Administrative Automation Agent",
+  "description": "Intelligent healthcare administration platform with interactive 3D visuals, patient/doctor/appointment management, billing PDF invoicing, OCR document summaries, analytics, and MediAssist AI powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
